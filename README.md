@@ -24,15 +24,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-name: Full-year calendar
-uses: lowlighter/metrics@latest
-with:
-  filename: metrics.plugin.isocalendar.fullyear.svg
-  token: ${{ secrets.METRICS_TOKEN }}
-  base: ""
-  plugin_isocalendar: yes
-  plugin_isocalendar_duration: full-year
-
-
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)
