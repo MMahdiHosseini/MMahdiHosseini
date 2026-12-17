@@ -23,5 +23,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=MMahdiHosseini&data=followers,repositories,stars,commits)](https://github.com/Jurredr/github-widgetbox)
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)
