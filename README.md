@@ -1,4 +1,5 @@
-## Hello Dears 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3500&pause=1000&color=06D4C5BC&vCenter=true&width=435&height=32&lines=Hello+Dears+%F0%9F%91%8B;I+am+Mohmmad+Mahdi+Hosseini)](https://git.io/typing-svg)
 
 ***I hope everything goes well when you visit my github profile***
 
@@ -23,7 +24,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=MMahdiHosseini&data=repositories,stars)](https://github.com/Jurredr/github-widgetbox)
+name: Full-year calendar
+uses: lowlighter/metrics@latest
+with:
+  filename: metrics.plugin.isocalendar.fullyear.svg
+  token: ${{ secrets.METRICS_TOKEN }}
+  base: ""
+  plugin_isocalendar: yes
+  plugin_isocalendar_duration: full-year
+
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=MMahdiHosseini&custom_title=Mohammad%20Mahdi%20Hosseini%27s%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=transparent)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=MMahdiHosseini&langs_count=3&hide_values=true&theme=transparent)
